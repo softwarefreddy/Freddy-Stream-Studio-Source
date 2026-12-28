@@ -1,0 +1,43 @@
+name: Import reviewed source tree (one time)
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-reviewed-source.yml']
+permissions:
+  contents: write
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and unpack reviewed source only
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, pathlib, zipfile, stat
+          archive=pathlib.Path('Freddy-Stream-Studio-Reviewed-Source.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()=='0a4e5e3ac122cf79afea4113ccf1a9fecd181535b5a0be687e30a8ca44fa05fe', 'Archive digest mismatch'
+          with zipfile.ZipFile(archive) as source:
+              assert source.testzip() is None
+              seen=set()
+              for item in source.infolist():
+                  path=pathlib.PurePosixPath(item.filename)
+                  assert path.parts and not path.is_absolute() and not {'..','.git','.github'}.intersection(path.parts) and chr(92) not in item.filename
+                  assert item.filename not in seen and not stat.S_ISLNK(item.external_attr >> 16)
+                  seen.add(item.filename)
+                  if item.is_dir(): continue
+                  target=pathlib.Path(*path.parts)
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  assert not target.exists() or target==pathlib.Path('README.md'), 'Refusing overwrite'
+                  target.write_bytes(source.read(item))
+              print('Reviewed source files:',len(seen))
+          PY
+          git rm 'Freddy-Stream-Studio-Reviewed-Source.zip'
+          git add -A
+          git diff --cached --stat
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import checksum-verified reviewed source tree'
+          git push origin HEAD:main
