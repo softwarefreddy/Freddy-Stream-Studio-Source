@@ -1,0 +1,81 @@
+pad_number,midi_note,label,file,voice_trigger
+1,56,Audience Applause,01 Reactions and Comedy/001 - Audience Applause.ogg,audience applause
+2,57,Clap + Cheer,01 Reactions and Comedy/002 - Clap + Cheer.ogg,clap and cheer
+3,58,Big Applause,01 Reactions and Comedy/003 - Big Applause.ogg,big applause
+4,59,Hurray,01 Reactions and Comedy/004 - Hurray.ogg,hurray
+5,60,Growing Applause,01 Reactions and Comedy/005 - Growing Applause.ogg,growing applause
+6,61,Burst of Laughter,01 Reactions and Comedy/006 - Burst of Laughter.ogg,burst of laughter
+7,62,Crowd Ohhh,01 Reactions and Comedy/007 - Crowd Ohhh.ogg,crowd ohhh
+8,63,Awkward Crickets,02 Animals and Nature/008 - Awkward Crickets.ogg,awkward crickets
+9,48,Burp,01 Reactions and Comedy/009 - Burp.ogg,burp
+10,49,Wet Fart,01 Reactions and Comedy/010 - Wet Fart.ogg,wet fart
+11,50,Baby Sneeze,01 Reactions and Comedy/011 - Baby Sneeze.ogg,baby sneeze
+12,51,Sneeze,01 Reactions and Comedy/012 - Sneeze.ogg,sneeze
+13,52,Baby Giggles,01 Reactions and Comedy/013 - Baby Giggles.ogg,baby giggles
+14,53,Baby Yawn,01 Reactions and Comedy/014 - Baby Yawn.ogg,baby yawn
+15,54,Tummy Grumble,01 Reactions and Comedy/015 - Tummy Grumble.ogg,tummy grumble
+16,55,Mouth Pop,01 Reactions and Comedy/016 - Mouth Pop.ogg,mouth pop
+17,40,Human Goat,01 Reactions and Comedy/017 - Human Goat.ogg,human goat
+18,41,Human Pig,01 Reactions and Comedy/018 - Human Pig.ogg,human pig
+19,42,Human Wolf,01 Reactions and Comedy/019 - Human Wolf.ogg,human wolf
+20,43,Pain Grunt,01 Reactions and Comedy/020 - Pain Grunt.ogg,pain grunt
+21,44,Jump Grunts,01 Reactions and Comedy/021 - Jump Grunts.ogg,jump grunts
+22,45,Frustration,01 Reactions and Comedy/022 - Frustration.ogg,frustration
+23,46,Cartoon Laugh,01 Reactions and Comedy/023 - Cartoon Laugh.ogg,cartoon laugh
+24,47,Evil Laugh,01 Reactions and Comedy/024 - Evil Laugh.ogg,evil laugh
+25,32,Cat Purr,02 Animals and Nature/025 - Cat Purr.ogg,cat purr
+26,33,Cat Meow,02 Animals and Nature/026 - Cat Meow.ogg,cat meow
+27,34,Dog Bark,02 Animals and Nature/027 - Dog Bark.ogg,dog bark
+28,35,Hen Clucks,02 Animals and Nature/028 - Hen Clucks.ogg,hen clucks
+29,36,Goat Herd,02 Animals and Nature/029 - Goat Herd.ogg,goat herd
+30,37,Sheep Bleating,02 Animals and Nature/030 - Sheep Bleating.ogg,sheep bleating
+31,38,Rooster Crow,02 Animals and Nature/031 - Rooster Crow.ogg,rooster crow
+32,39,Loon Call,02 Animals and Nature/032 - Loon Call.ogg,loon call
+33,24,Books Drop,03 Impacts and Foley/033 - Books Drop.ogg,books drop
+34,25,Clonk Crash,03 Impacts and Foley/034 - Clonk Crash.ogg,clonk crash
+35,26,Dull Thud,03 Impacts and Foley/035 - Dull Thud.ogg,dull thud
+36,27,Tool Drop,03 Impacts and Foley/036 - Tool Drop.ogg,tool drop
+37,28,Cage Hit,03 Impacts and Foley/037 - Cage Hit.ogg,cage hit
+38,29,Door Knock,03 Impacts and Foley/038 - Door Knock.ogg,door knock
+39,30,Knocker,03 Impacts and Foley/039 - Knocker.ogg,knocker
+40,31,Coin Drop,03 Impacts and Foley/040 - Coin Drop.ogg,coin drop
+41,16,Spaghetti Snap,04 Home and Kitchen/041 - Spaghetti Snap.ogg,spaghetti snap
+42,17,Lighter Click,04 Home and Kitchen/042 - Lighter Click.ogg,lighter click
+43,18,Cutlery Clatter,04 Home and Kitchen/043 - Cutlery Clatter.ogg,cutlery clatter
+44,19,Spray,04 Home and Kitchen/044 - Spray.ogg,spray
+45,20,Bubbling Water,04 Home and Kitchen/045 - Bubbling Water.ogg,bubbling water
+46,21,Air Blast,05 Tech and Mechanical/046 - Air Blast.ogg,air blast
+47,22,Small Click,05 Tech and Mechanical/047 - Small Click.ogg,small click
+48,23,Electric Buzz,05 Tech and Mechanical/048 - Electric Buzz.ogg,electric buzz
+49,8,Thunder,02 Animals and Nature/049 - Thunder.ogg,thunder
+50,9,Rain on Window,02 Animals and Nature/050 - Rain on Window.ogg,rain on window
+51,10,Fire Crackle,02 Animals and Nature/051 - Fire Crackle.ogg,fire crackle
+52,11,Pebble Beach,02 Animals and Nature/052 - Pebble Beach.ogg,pebble beach
+53,12,Creek Flow,02 Animals and Nature/053 - Creek Flow.ogg,creek flow
+54,13,Twig Snap,02 Animals and Nature/054 - Twig Snap.ogg,twig snap
+55,14,Night Ambience,02 Animals and Nature/055 - Night Ambience.ogg,night ambience
+56,15,Tidal Water,02 Animals and Nature/056 - Tidal Water.ogg,tidal water
+57,0,Seatbelt Click,06 Vehicles and Outdoors/057 - Seatbelt Click.ogg,seatbelt click
+58,1,Car Horn,06 Vehicles and Outdoors/058 - Car Horn.ogg,car horn
+59,2,Budgie Chirp,02 Animals and Nature/059 - Budgie Chirp.ogg,budgie chirp
+60,3,Dove Coo,02 Animals and Nature/060 - Dove Coo.ogg,dove coo
+61,4,Turkey Gobble,02 Animals and Nature/061 - Turkey Gobble.ogg,turkey gobble
+62,5,Gull Call,02 Animals and Nature/062 - Gull Call.ogg,gull call
+63,6,Rainforest Walk,02 Animals and Nature/063 - Rainforest Walk.ogg,rainforest walk
+64,7,Chicken Chatter,02 Animals and Nature/064 - Chicken Chatter.ogg,chicken chatter
+73,100,Laughter,01 Reactions and Comedy/065 - Laughter.ogg,laughter
+74,101,Short Laugh,01 Reactions and Comedy/066 - Short Laugh.ogg,short laugh
+75,102,Laugh + Throat Clear,01 Reactions and Comedy/067 - Laugh + Throat Clear.ogg,laugh and throat clear
+76,103,Gulp,01 Reactions and Comedy/068 - Gulp.ogg,gulp
+77,104,Short Coughs,01 Reactions and Comedy/069 - Short Coughs.ogg,short coughs
+78,105,Shriek,01 Reactions and Comedy/070 - Shriek.ogg,shriek
+79,106,Elf Laugh,01 Reactions and Comedy/071 - Elf Laugh.ogg,elf laugh
+80,107,Beast Laugh,01 Reactions and Comedy/072 - Beast Laugh.ogg,beast laugh
+65,112,Clip Stop,CONTROL,
+66,113,Solo,CONTROL,
+67,114,Mute,CONTROL,
+68,115,Rec Arm,CONTROL,
+69,116,Select,CONTROL,
+70,117,Drum,CONTROL,
+71,118,Note,CONTROL,
+72,119,Stop All Clips,CONTROL,

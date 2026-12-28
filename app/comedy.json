@@ -1,0 +1,642 @@
+{
+  "0": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/001 - Audience Applause.ogg",
+    "name": "Audience Applause",
+    "midi": "note:0:56",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "1": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/002 - Clap + Cheer.ogg",
+    "name": "Clap + Cheer",
+    "midi": "note:0:57",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "2": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/003 - Big Applause.ogg",
+    "name": "Big Applause",
+    "midi": "note:0:58",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "3": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/004 - Hurray.ogg",
+    "name": "Hurray",
+    "midi": "note:0:59",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "4": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/005 - Growing Applause.ogg",
+    "name": "Growing Applause",
+    "midi": "note:0:60",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "5": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/006 - Burst of Laughter.ogg",
+    "name": "Burst of Laughter",
+    "midi": "note:0:61",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "6": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/007 - Crowd Ohhh.ogg",
+    "name": "Crowd Ohhh",
+    "midi": "note:0:62",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "7": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/008 - Awkward Crickets.ogg",
+    "name": "Awkward Crickets",
+    "midi": "note:0:63",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "8": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/009 - Burp.ogg",
+    "name": "Burp",
+    "midi": "note:0:48",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "9": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/010 - Wet Fart.ogg",
+    "name": "Wet Fart",
+    "midi": "note:0:49",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "10": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/011 - Baby Sneeze.ogg",
+    "name": "Baby Sneeze",
+    "midi": "note:0:50",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "11": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/012 - Sneeze.ogg",
+    "name": "Sneeze",
+    "midi": "note:0:51",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "12": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/013 - Baby Giggles.ogg",
+    "name": "Baby Giggles",
+    "midi": "note:0:52",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "13": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/014 - Baby Yawn.ogg",
+    "name": "Baby Yawn",
+    "midi": "note:0:53",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "14": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/015 - Tummy Grumble.ogg",
+    "name": "Tummy Grumble",
+    "midi": "note:0:54",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "15": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/016 - Mouth Pop.ogg",
+    "name": "Mouth Pop",
+    "midi": "note:0:55",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "16": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/017 - Human Goat.ogg",
+    "name": "Human Goat",
+    "midi": "note:0:40",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "17": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/018 - Human Pig.ogg",
+    "name": "Human Pig",
+    "midi": "note:0:41",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "18": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/019 - Human Wolf.ogg",
+    "name": "Human Wolf",
+    "midi": "note:0:42",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "19": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/020 - Pain Grunt.ogg",
+    "name": "Pain Grunt",
+    "midi": "note:0:43",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "20": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/021 - Jump Grunts.ogg",
+    "name": "Jump Grunts",
+    "midi": "note:0:44",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "21": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/022 - Frustration.ogg",
+    "name": "Frustration",
+    "midi": "note:0:45",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "22": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/023 - Cartoon Laugh.ogg",
+    "name": "Cartoon Laugh",
+    "midi": "note:0:46",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "23": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/024 - Evil Laugh.ogg",
+    "name": "Evil Laugh",
+    "midi": "note:0:47",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "24": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/025 - Cat Purr.ogg",
+    "name": "Cat Purr",
+    "midi": "note:0:32",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "25": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/026 - Cat Meow.ogg",
+    "name": "Cat Meow",
+    "midi": "note:0:33",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "26": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/027 - Dog Bark.ogg",
+    "name": "Dog Bark",
+    "midi": "note:0:34",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "27": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/028 - Hen Clucks.ogg",
+    "name": "Hen Clucks",
+    "midi": "note:0:35",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "28": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/029 - Goat Herd.ogg",
+    "name": "Goat Herd",
+    "midi": "note:0:36",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "29": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/030 - Sheep Bleating.ogg",
+    "name": "Sheep Bleating",
+    "midi": "note:0:37",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "30": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/031 - Rooster Crow.ogg",
+    "name": "Rooster Crow",
+    "midi": "note:0:38",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "31": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/032 - Loon Call.ogg",
+    "name": "Loon Call",
+    "midi": "note:0:39",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "32": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/033 - Books Drop.ogg",
+    "name": "Books Drop",
+    "midi": "note:0:24",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "33": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/034 - Clonk Crash.ogg",
+    "name": "Clonk Crash",
+    "midi": "note:0:25",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "34": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/035 - Dull Thud.ogg",
+    "name": "Dull Thud",
+    "midi": "note:0:26",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "35": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/036 - Tool Drop.ogg",
+    "name": "Tool Drop",
+    "midi": "note:0:27",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "36": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/037 - Cage Hit.ogg",
+    "name": "Cage Hit",
+    "midi": "note:0:28",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "37": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/038 - Door Knock.ogg",
+    "name": "Door Knock",
+    "midi": "note:0:29",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "38": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/039 - Knocker.ogg",
+    "name": "Knocker",
+    "midi": "note:0:30",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "39": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/03 Impacts and Foley/040 - Coin Drop.ogg",
+    "name": "Coin Drop",
+    "midi": "note:0:31",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "40": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/04 Home and Kitchen/041 - Spaghetti Snap.ogg",
+    "name": "Spaghetti Snap",
+    "midi": "note:0:16",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "41": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/04 Home and Kitchen/042 - Lighter Click.ogg",
+    "name": "Lighter Click",
+    "midi": "note:0:17",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "42": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/04 Home and Kitchen/043 - Cutlery Clatter.ogg",
+    "name": "Cutlery Clatter",
+    "midi": "note:0:18",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "43": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/04 Home and Kitchen/044 - Spray.ogg",
+    "name": "Spray",
+    "midi": "note:0:19",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "44": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/04 Home and Kitchen/045 - Bubbling Water.ogg",
+    "name": "Bubbling Water",
+    "midi": "note:0:20",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "45": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/05 Tech and Mechanical/046 - Air Blast.ogg",
+    "name": "Air Blast",
+    "midi": "note:0:21",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "46": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/05 Tech and Mechanical/047 - Small Click.ogg",
+    "name": "Small Click",
+    "midi": "note:0:22",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "47": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/05 Tech and Mechanical/048 - Electric Buzz.ogg",
+    "name": "Electric Buzz",
+    "midi": "note:0:23",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "48": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/049 - Thunder.ogg",
+    "name": "Thunder",
+    "midi": "note:0:8",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "49": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/050 - Rain on Window.ogg",
+    "name": "Rain on Window",
+    "midi": "note:0:9",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "50": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/051 - Fire Crackle.ogg",
+    "name": "Fire Crackle",
+    "midi": "note:0:10",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "51": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/052 - Pebble Beach.ogg",
+    "name": "Pebble Beach",
+    "midi": "note:0:11",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "52": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/053 - Creek Flow.ogg",
+    "name": "Creek Flow",
+    "midi": "note:0:12",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "53": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/054 - Twig Snap.ogg",
+    "name": "Twig Snap",
+    "midi": "note:0:13",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "54": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/055 - Night Ambience.ogg",
+    "name": "Night Ambience",
+    "midi": "note:0:14",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "55": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/056 - Tidal Water.ogg",
+    "name": "Tidal Water",
+    "midi": "note:0:15",
+    "volume": 80,
+    "color": "#286452"
+  },
+  "56": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/06 Vehicles and Outdoors/057 - Seatbelt Click.ogg",
+    "name": "Seatbelt Click",
+    "midi": "note:0:0",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "57": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/06 Vehicles and Outdoors/058 - Car Horn.ogg",
+    "name": "Car Horn",
+    "midi": "note:0:1",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "58": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/059 - Budgie Chirp.ogg",
+    "name": "Budgie Chirp",
+    "midi": "note:0:2",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "59": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/060 - Dove Coo.ogg",
+    "name": "Dove Coo",
+    "midi": "note:0:3",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "60": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/061 - Turkey Gobble.ogg",
+    "name": "Turkey Gobble",
+    "midi": "note:0:4",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "61": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/062 - Gull Call.ogg",
+    "name": "Gull Call",
+    "midi": "note:0:5",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "62": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/063 - Rainforest Walk.ogg",
+    "name": "Rainforest Walk",
+    "midi": "note:0:6",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "63": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/02 Animals and Nature/064 - Chicken Chatter.ogg",
+    "name": "Chicken Chatter",
+    "midi": "note:0:7",
+    "volume": 80,
+    "color": "#9b5429"
+  },
+  "64": {
+    "action": "quick",
+    "value": "APC Clip Stop",
+    "name": "Clip Stop",
+    "midi": "note:0:112",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "65": {
+    "action": "quick",
+    "value": "APC Solo",
+    "name": "Solo",
+    "midi": "note:0:113",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "66": {
+    "action": "quick",
+    "value": "APC Mute",
+    "name": "Mute",
+    "midi": "note:0:114",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "67": {
+    "action": "quick",
+    "value": "APC Rec Arm",
+    "name": "Rec Arm",
+    "midi": "note:0:115",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "68": {
+    "action": "quick",
+    "value": "APC Select",
+    "name": "Select",
+    "midi": "note:0:116",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "69": {
+    "action": "quick",
+    "value": "APC Drum",
+    "name": "Drum",
+    "midi": "note:0:117",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "70": {
+    "action": "quick",
+    "value": "APC Note",
+    "name": "Note",
+    "midi": "note:0:118",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "71": {
+    "action": "quick",
+    "value": "APC Stop All Clips",
+    "name": "Stop All Clips",
+    "midi": "note:0:119",
+    "volume": 80,
+    "color": "#24568a"
+  },
+  "72": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/065 - Laughter.ogg",
+    "name": "Laughter",
+    "midi": "note:0:100",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "73": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/066 - Short Laugh.ogg",
+    "name": "Short Laugh",
+    "midi": "note:0:101",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "74": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/067 - Laugh + Throat Clear.ogg",
+    "name": "Laugh + Throat Clear",
+    "midi": "note:0:102",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "75": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/068 - Gulp.ogg",
+    "name": "Gulp",
+    "midi": "note:0:103",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "76": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/069 - Short Coughs.ogg",
+    "name": "Short Coughs",
+    "midi": "note:0:104",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "77": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/070 - Shriek.ogg",
+    "name": "Shriek",
+    "midi": "note:0:105",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "78": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/071 - Elf Laugh.ogg",
+    "name": "Elf Laugh",
+    "midi": "note:0:106",
+    "volume": 80,
+    "color": "#67448b"
+  },
+  "79": {
+    "action": "sound",
+    "value": "Freddy Ultimate Real Sound Pack/01 Reactions and Comedy/072 - Beast Laugh.ogg",
+    "name": "Beast Laugh",
+    "midi": "note:0:107",
+    "volume": 80,
+    "color": "#67448b"
+  }
+}

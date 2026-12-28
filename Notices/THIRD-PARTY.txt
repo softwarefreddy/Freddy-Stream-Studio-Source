@@ -1,0 +1,16 @@
+Freddy Stream Studio V1 CyberCore - bundled third-party runtime
+Python 3.11.9: https://www.python.org/downloads/release/python-3119/
+PySide6 Essentials / shiboken6 6.8.3: LGPL-3.0; corresponding source:
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/pyside-setup-everywhere-src-6.8.3.tar.xz
+https://download.qt.io/official_releases/qt/6.8/6.8.3/single/
+Qt binaries remain separate and replaceable. You may modify and replace the
+LGPL libraries, and reverse-engineer for debugging such modifications.
+pygame 2.6.1: LGPL-2.1; https://github.com/pygame/pygame/releases/tag/2.6.1
+SDL and bundled codecs: see pygame package notices.
+pycaw, comtypes, mido, python-rtmidi, packaging and psutil: see individual
+package metadata and licenses under runtime/Lib/site-packages.
+The Windows audio and MIDI endpoints are existing OS or device-driver services.
+SteelSeries Sonar virtual endpoints are detected when Sonar is installed and
+running; SteelSeries GG, device-specific drivers and hardware firmware are
+not redistributed.
+99 included public domain/CC0 recordings are credited in Freddy Ultimate Real Sound Pack/SOURCE CREDITS.json. Legacy WAV recordings are deliberately omitted.
