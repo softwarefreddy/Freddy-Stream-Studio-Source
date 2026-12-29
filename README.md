@@ -1,10 +1,28 @@
 # Freddy Stream Studio
 
-Freddy Stream Studio is an independently developed Windows audio and streaming application from Freddy Software, Canada. It gives streamers and creators a six-fader mixer, per-application volume controls, MIDI controller mapping, soundboard and visual effects in one place.
+**A practical audio workspace for streamers, creators and gamers.**
 
-**This repository publishes the Windows source candidate for review.** It is not the stable download hub, is not signed, and does not represent a hardware-certified release. [Existing downloads](https://github.com/softwarefreddy/softwarefreddy/releases) remain separate.
+Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and audio-reactive visuals into one desktop application. It is independently developed in British Columbia, Canada, and the core mixer can be used without a Freddy AI server.
 
-## What it includes
+[Website](https://freddysoftware.com/) · [Download the public previews](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
+
+## Downloads for everyday testing
+
+The main Freddy Software hub hosts the current public previews, release notes and checksums. This repository is for reviewing and building the Windows source candidate; it does not represent the exact same release or a hardware-certified build.
+
+| Platform | Latest public preview |
+| --- | --- |
+| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) |
+| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio.deb) |
+| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
+
+[Release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
+
+### Controller integration (active testing)
+
+[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is a separate, free local-first integration project for Stream Deck buttons and dials. Physical device compatibility and an installer remain unconfirmed. This is not a claim of hardware-certified compatibility.
+
+## What this Windows source candidate includes
 
 - Six default mixer faders: Game, Chat, Media, Aux, Stream Mix and Mic.
 - Individual Windows playback-session volume and mute, with independent application trims and master gain.
