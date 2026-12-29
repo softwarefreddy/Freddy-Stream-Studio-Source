@@ -6,6 +6,8 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 [Website](https://freddysoftware.com/) · [Download the public previews](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
 
+![Illustrated six-channel mixer, app controls, MIDI, soundboard and resources](freddy-stream-studio-overview.svg)
+
 ## Downloads for everyday testing
 
 The main Freddy Software hub hosts the current public previews, release notes and checksums. This repository is for reviewing and building the Windows source candidate; it does not represent the exact same release or a hardware-certified build.
@@ -20,7 +22,7 @@ The main Freddy Software hub hosts the current public previews, release notes an
 
 ### Controller integration (active testing)
 
-[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is a separate, free local-first integration project for Stream Deck buttons and dials. Physical device compatibility and an installer remain unconfirmed. This is not a claim of hardware-certified compatibility.
+[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is a separate, free local-first integration project for Stream Deck buttons and dials. A CLI-packaged plugin preview, source and 14 device layout recipes are available. Native hardware testing and the separate Studio bridge release are pending; compatibility is not certified.
 
 ## What this Windows source candidate includes
 
