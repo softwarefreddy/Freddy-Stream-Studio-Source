@@ -10,6 +10,10 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 ## Version 1 downloads
 
+**Audio Interface Update:** verified Windows private drag-and-drop moves no longer show unnecessary popups; silent/offline sources hide without deleting saved group assignments. New live stream exposure retains separate consent. Linux main tiles hide inactive, corked, muted, zero-volume and unverified sessions (state-based visibility); the Application Mixer retains all detected sources. Linux hardware remains untested. [Manual audio setup profiles](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup-Profiles.zip) include Game A / Media B / Chat C / Aux D, free monitoring, Hi-Fi and optional NVIDIA references. Not an importable preset.
+
+**Regression checks:** verify private routing and live meters; ensure inactive cards hide while assignments persist; verify exposure consent, same-cable feedback blocking, owned-only restart with stream/mic gates off, tray restore and explicit Quit. Keep settings backed up and compare SHA-256 before installing.
+
 - **Optional Windows setup helper:** [Freddy Audio Setup installer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.exe) · [Portable BAT](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.bat) · [Full source and build instructions](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup-Source.zip). Lists endpoints and opens Windows settings; no automatic audio changes or drivers. Testing preview.
 - [Windows audio configuration: VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok](Windows-Audio-Setup.md)
 - [Ion Blue visual preset](Freddy-Ion-Blue-Visual-Preset.json) (visual settings only)
@@ -21,13 +25,13 @@ The main Freddy Software hub hosts Version 1 installers, release notes and check
 
 | Platform | Version 1 download |
 | --- | --- |
-| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Setup.exe) |
-| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio.deb) |
-| Windows Complete | [Freddy AI + Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
-| Linux Complete | [Freddy AI + Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Complete-Installer-Linux.deb) |
-| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
+| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup.exe) |
+| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio.deb) |
+| Windows Complete | [Freddy AI + Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
+| Linux Complete | [Freddy AI + Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Complete-Installer-Linux.deb) |
+| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
 
-[Studio Version 1 release notes](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/v1.0.0) · [Previous release for rollback](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
+[Studio Version 1 release notes](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/latest) · [Previous Version 1 for rollback](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
 
 ### Controller integration (active testing)
 
