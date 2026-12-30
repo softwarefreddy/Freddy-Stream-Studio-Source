@@ -10,15 +10,20 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 ## Downloads for everyday testing
 
+- [Windows audio configuration: VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok](Windows-Audio-Setup.md)
+- [Ion Blue visual preset](Freddy-Ion-Blue-Visual-Preset.json) (visual settings only)
+- [Linux mixer screenshot](Freddy-Stream-Studio-Linux-Compact-Mixer.png) (actual application running in a UI test environment; native audio devices unavailable in this capture)
+
+
 The main Freddy Software hub hosts the current public previews, release notes and checksums. This repository is for reviewing and building the Windows source candidate; it does not represent the exact same release or a hardware-certified build.
 
 | Platform | Latest public preview |
 | --- | --- |
 | Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) |
-| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio.deb) |
+| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/Freddy-Stream-Studio.deb) |
 | Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
 
-[Release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
+[Windows release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [Windows SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt) · [Linux mixer release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.7) · [Linux SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
 
 ### Controller integration (active testing)
 
