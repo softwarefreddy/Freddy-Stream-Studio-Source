@@ -10,6 +10,15 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 ## Version 1 downloads
 
+**Recommended Setups (Windows):** the latest approved release adds exact detected audio setup choices under Settings → Profiles, alongside My Profiles. Preview before applying; applying saves a routing backup and never starts capture or broadcast. Linux remains on its previous official package.
+
+## Configuration & Setup Guides
+
+- **Windows:** [Complete Windows configuration and setup guide](docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). Learn VB-Audio mapping, independent Personal/Stream routes, microphone effects, OBS/TikTok, app routing and the new Settings → Profiles → Recommended Setups workflow. Includes safe setup and troubleshooting instructions; Windows installers remain unsigned.
+- **Linux:** [Complete illustrated Linux configuration and setup guide](docs/linux/LINUX-SETUP.md), including native PulseAudio/PipeWire, profiles, routing, soundboard, resources, and 13 actual screenshots. These captures show the official Linux build in an isolated Qt desktop without attached physical hardware; they do not claim live audio hardware certification. Linux package contents are unchanged in this Windows maintenance release.
+
+![Actual Freddy Stream Studio Linux mixer](docs/linux/screenshots/linux-mixer-controls.png)
+
 **Audio Interface Update:** verified Windows private drag-and-drop moves no longer show unnecessary popups; silent/offline sources hide without deleting saved group assignments. New live stream exposure retains separate consent. Linux main tiles hide inactive, corked, muted, zero-volume and unverified sessions (state-based visibility); the Application Mixer retains all detected sources. Linux hardware remains untested. [Manual audio setup profiles](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup-Profiles.zip) include Game A / Media B / Chat C / Aux D, free monitoring, Hi-Fi and optional NVIDIA references. Not an importable preset.
 
 **Regression checks:** verify private routing and live meters; ensure inactive cards hide while assignments persist; verify exposure consent, same-cable feedback blocking, owned-only restart with stream/mic gates off, tray restore and explicit Quit. Keep settings backed up and compare SHA-256 before installing.
