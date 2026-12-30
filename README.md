@@ -10,6 +10,7 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 ## Downloads for everyday testing
 
+- **Optional Windows setup helper:** [Freddy Audio Setup installer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.exe) · [Portable BAT](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.bat) · [Full source and build instructions](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup-Source.zip). Lists endpoints and opens Windows settings; no automatic audio changes or drivers. Testing preview.
 - [Windows audio configuration: VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok](Windows-Audio-Setup.md)
 - [Ion Blue visual preset](Freddy-Ion-Blue-Visual-Preset.json) (visual settings only)
 - [Windows Application Mixer screenshot excerpts](Freddy-Windows-Actual-Application-Mixer-Excerpts.png) (captured on the developer’s Windows computer, showing assigned applications and session counts; cropped for privacy)
