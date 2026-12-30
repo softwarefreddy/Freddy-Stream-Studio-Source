@@ -163,3 +163,8 @@ Pending: physical Windows installation/repair/removal, real audio playback, micr
 - [MIT licence](LICENSE) for Freddy-owned code and documentation only; [third-party notices and asset terms](NOTICE.md).
 
 [Support Freddy Software on Ko-fi](https://ko-fi.com/freddyai). Donations are optional.
+
+
+## Automatic application routing — testing preview
+
+[Download the Windows installer, Windows updater ZIP or Linux DEB](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2), or [test the Complete installers](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). This separate prerelease does not replace the main downloads. Windows native automatic routing is verified only on build 26300.10251; other builds use guided routing. Linux physical audio and complete installer testing remain pending. Live routing requires separate opt-in and confirmation before exposing new audio to stream.
