@@ -34,6 +34,96 @@ The main Freddy Software hub hosts the current public previews, release notes an
 - Optional local voice tools and optional paired Freddy AI companion. Local mixer operation needs no Freddy server.
 - A simple local source-snapshot creation and inspection feature. Code update ZIP execution and automatic restoration are intentionally disabled until an authenticated update path is reviewed. Use the official installer for version changes.
 
+## Windows setup: VB-Audio virtual cables (experimental AURA routing)
+
+Freddy Stream Studio can use the Windows audio endpoints that an independently installed virtual cable provides. The following is a **recommended testing layout**, not a hardware-certified configuration. Separate Personal/Stream capture and playback requires a matching AURA Control Hub test build with a verified, enabled Freddy-owned Universal Mix route. The older public preview and reviewed source candidate above may not expose this full routing workflow. If a device or route is unavailable or fails verification, do not force it; use the existing Windows per-app mixer and OBS app capture instead.
+
+### Optional VB-Audio add-ons — official downloads and licensing
+
+These are third-party products, not Freddy drivers. Install them yourself from the vendor and keep the original signatures. They are optional and are not bundled, modified, rebranded or redistributed by Freddy Software. Choose licences/donations appropriate to your use; the additional paired cables require their own vendor download entitlement.
+
+| Add-on | Suggested role | Official link |
+| --- | --- | --- |
+| VB-CABLE (standard, optional) | A spare virtual audio path for other applications | [VB-CABLE](https://shop.vb-audio.com/en/win-apps/11-vb-cable.html) |
+| VB-CABLE A + B | Game and voice chat | [Get A+B](https://shop.vb-audio.com/en/win-apps/12-vb-cable-ab.html) |
+| VB-CABLE C + D | Media and auxiliary apps | [Get C+D](https://shop.vb-audio.com/en/win-apps/24-vb-cable-cd.html) |
+| Hi-Fi Cable + ASIO Bridge | Dedicated stereo broadcast output; ASIO bridge optional | [Get Hi-Fi Cable & ASIO Bridge](https://shop.vb-audio.com/en/win-apps/19-hifi-cable-asio-bridge.html) |
+
+[Official downloads and manuals](https://vb-audio.com/Cable/) · [VB-Audio licensing](https://vb-audio.com/Services/licensing.htm)
+
+### 1. Recommended signal flow
+
+Each virtual cable has a playback device named **Input** and a recording device named **Output**. Your application plays into Input; the mixer receives that cable's Output. Do not reverse them. Hi-Fi Cable is reserved for the mix going to the streaming software, not individual apps.
+
+```mermaid
+flowchart LR
+    G[Game] --> A[CABLE-A Input to Output]
+    D[Discord or voice chat] --> B[CABLE-B Input to Output]
+    M[Browser or media] --> C[CABLE-C Input to Output]
+    X[Freddy AI or aux app] --> V[CABLE-D Input to Output]
+    A --> F[Freddy Universal Mix]
+    B --> F
+    C --> F
+    V --> F
+    MIC[Physical microphone] --> F
+    F --> P[Personal mix]
+    F --> S[Stream mix]
+    P --> HP[Headphones or speakers]
+    S --> H[Hi-Fi Cable Input to Output]
+    H --> O[OBS or TikTok LIVE Studio]
+```
+
+*Diagram: intended AURA test routing. It is not a screenshot or evidence of a verified hardware run.*
+
+| Channel | Application playback / Windows output | Freddy recording source |
+| --- | --- | --- |
+| Game | CABLE-A Input | CABLE-A Output |
+| Chat | CABLE-B Input | CABLE-B Output |
+| Media | CABLE-C Input | CABLE-C Output |
+| Aux | CABLE-D Input | CABLE-D Output |
+| Mic | Not a playback cable | Your real USB, XLR interface or internal microphone |
+| Stream Mix | Freddy stream playback: Hi-Fi Cable Input | External streaming app captures Hi-Fi Cable Output |
+
+### 2. Install and configure Windows 11
+
+1. Close OBS, Freddy and other audio applications. Download the original VB-Audio packages above, extract them, run the correct vendor installer for your Windows architecture as administrator only for installation, and reboot as instructed by the vendor. Never disable driver-signature enforcement or Windows security protections.
+2. Open **Start > Settings > System > Sound**. Under Output, keep your physical headphones (or speakers) selected as the normal default. Under Input, choose your physical microphone. Retain the original settings if you intend to switch back.
+3. Open the games, Discord, browsers and other sources, and start playback so Windows discovers their active audio sessions. Open **Settings > System > Sound > Volume mixer > Apps**. Expand each app's entry and choose its playback device from the table. Alternatively, use the application's own audio output selector; restart it if it retains its old endpoint. Leave Discord's microphone input on the real mic unless you deliberately configure a separate processed mic path.
+4. Open **Settings > System > Sound > More sound settings**. In **Playback**, select each cable's Input > Properties > Advanced. In **Recording**, select the matching Output > Properties > Advanced. Aim for stereo 48,000 Hz throughout where available. For Hi-Fi Cable specifically the sample rates must match at both ends. If 48 kHz is unsupported, choose the same available format at both ends, and match the mixer/streaming application's rate. Do not enable Windows **Listen to this device** on cables used by Freddy, which could duplicate monitoring or form a feedback loop.
+5. For Windows 10, the comparable controls are **Settings > System > Sound > App volume and device preferences** and the classic Sound control panel. Windows 10 support varies with the installed applications and drivers.
+
+### 3. Configure Freddy Stream Studio (matching AURA test build)
+
+1. Open Freddy Studio with SteelSeries Sonar closed if using this dedicated VB-Audio route. Back up your audio profile first. Choose the supported Universal Mix / Routing configuration rather than a Sonar-managed or duplicate direct route. Older versions may not provide the capture/mix controls described here.
+2. In Routing, assign each detected recording endpoint to the corresponding channel using the table. If the panel presents only an application playback/session selector, that is volume control, not a PCM capture route; do not treat it as a mixed audio output. Use the supported and verified capture branch only. Select your physical microphone in Mic; enable capture deliberately.
+3. Select your physical headphones as Personal monitor output 1 and speakers as output 2, when available. Switch using the Headphones/Speakers rocker. Select Hi-Fi Cable Input as stream playback output. Never capture Hi-Fi Cable Output back into a Freddy input channel, and never monitor into one of the source cables.
+4. Start with the supported route bypassed or disabled and monitor its verified status. Once the endpoints have been checked, enable the owned route and adjust Personal and Stream gains separately; for example, keep Discord Personal on and Stream off when you do not want viewers to hear it. Only active, verified supported branches carry Freddy DSP; noise attenuation, EQ and other effects cannot process every third-party audio path. Use low starting levels and avoid clipping. Do not route the same audio through native and owned paths simultaneously.
+5. Play one source at a time; confirm its channel meter, headphone sound, and stream meter. Test the Personal/Stream toggles, source trims, microphone and soundboard before streaming. For the built-in soundboard use only its supported output route; if it is already mixed internally, do not also loop it through D. If the app cannot select or verify a cable endpoint, stop and report the build/device details rather than claiming routing works.
+
+### 4. OBS Studio / TikTok LIVE Studio
+
+- In OBS, set the audio sample rate to 48 kHz when supported. Add **Sources > + > Audio Input Capture**, name it Freddy Stream Mix, and choose **Hi-Fi Cable Output**.
+- In **Settings > Audio**, disable duplicate global Desktop Audio and Mic/Aux captures **only when** the Freddy mix already contains those sources. Remove or disable any duplicate scene capture. In **Advanced Audio Properties**, set the Freddy Stream Mix source's audio monitoring to **Monitor Off**; listen through Freddy's physical monitor instead. Keep the mix on the desired OBS audio track.
+- In TikTok LIVE Studio, select **Hi-Fi Cable Output** as the audio input source if the client offers it. Disable duplicate desktop/mic captures only if the combined stream mix contains them. The exact controls may differ between client versions.
+- Record a 30-second private test, then listen back to verify every source and ensure Personal-only audio is absent from the recording. Do not go live until the test sounds right.
+
+### 5. Hi-Fi Cable and ASIO Bridge
+
+Hi-Fi Cable can be used as an ordinary virtual playback/recording pair. **ASIO Bridge is not necessary** for this Windows/OBS workflow. Keep it closed/disabled unless you intentionally need to connect Hi-Fi Cable to a compatible ASIO hardware interface. ASIO Bridge is a separate routing mode; Freddy's current native ASIO compatibility is not certified. Avoid two programs trying to claim the same hardware exclusively.
+
+| Symptom | First thing to check |
+| --- | --- |
+| No app audio | Confirm the app is playing and Windows has the correct cable Input; check the matching Output meter and verify the Freddy route. |
+| No stream sound | Confirm Freddy renders to Hi-Fi Cable Input and streaming software captures Hi-Fi Cable Output. |
+| Crackling or incorrect speed | Match Hi-Fi Cable Input/Output sample rates, close competing exclusive audio apps and check stereo format. |
+| Echo or doubled sound | Check Windows Listen, duplicate OBS sources, direct/native routes and monitor settings. |
+| Mic is silent | Verify the physical mic and Windows microphone privacy permission, then the mapped Freddy branch. |
+| No Universal Mix capture controls | The installed build may only provide app/session volume controls. Use supported direct Windows endpoints and [OBS application audio capture](https://obsproject.com/kb/application-audio-capture-guide) until actual mixing has been verified. |
+
+For rollback, stop Freddy's owned capture/monitor routes, restore application outputs and Windows defaults to their previous physical devices, and reopen the apps. If removing a cable, use VB-Audio's official uninstall method; do not manually delete unrelated audio drivers. This Windows guide does not apply to the native Linux PipeWire/PulseAudio route.
+
+**External references:** [Microsoft Windows per-app audio troubleshooting](https://support.microsoft.com/en-us/windows/hardware/audio/fix-app-audio-not-working-while-system-sounds-work-in-windows) · [OBS audio sources](https://obsproject.com/kb/audio-sources/) · [OBS audio mixer guide](https://obsproject.com/kb/audio-mixer-guide/).
+
 ## Build from source
 
 Use a clean Windows x64 machine with Python 3.11.9 and official NSIS 3.10 for the current candidate build:
