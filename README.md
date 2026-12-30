@@ -19,11 +19,13 @@ The main Freddy Software hub hosts the current public previews, release notes an
 
 | Platform | Latest public preview |
 | --- | --- |
-| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) |
-| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/Freddy-Stream-Studio.deb) |
-| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
+| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Setup.exe) |
+| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio.deb) |
+| Windows Complete | [Freddy AI + Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
+| Linux Complete | [Freddy AI + Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Complete-Installer-Linux.deb) |
+| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
 
-[Windows release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [Windows SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt) · [Linux mixer release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.7) · [Linux SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
+[Current Windows & Linux release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
 
 ### Controller integration (active testing)
 
