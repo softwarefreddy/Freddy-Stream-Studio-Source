@@ -4,7 +4,7 @@
 
 Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and audio-reactive visuals into one desktop application. It is independently developed in British Columbia, Canada, and the core mixer can be used without a Freddy AI server.
 
-[Website](https://freddysoftware.com/) · [Download Version 1](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Version 1](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Full screenshot gallery](docs/SCREENSHOT-GALLERY.md) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
 
 ![Illustrated six-channel mixer, app controls, MIDI, soundboard and resources](freddy-stream-studio-overview.svg)
 
@@ -13,6 +13,8 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 **Recommended Setups (Windows):** the latest approved release adds exact detected audio setup choices under Settings → Profiles, alongside My Profiles. Preview before applying; applying saves a routing backup and never starts capture or broadcast. Linux remains on its previous official package.
 
 ## Configuration & Setup Guides
+
+**[Explore the full program-in-action screenshot gallery — 14 actual screenshots](docs/SCREENSHOT-GALLERY.md)**. Jump by feature or open the original image at full size.
 
 - **Windows:** [Complete Windows configuration and setup guide](docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). Learn VB-Audio mapping, independent Personal/Stream routes, microphone effects, OBS/TikTok, app routing and the new Settings → Profiles → Recommended Setups workflow. Includes safe setup and troubleshooting instructions; Windows installers remain unsigned.
 - **Linux:** [Complete illustrated Linux configuration and setup guide](docs/linux/LINUX-SETUP.md), including native PulseAudio/PipeWire, profiles, routing, soundboard, resources, and 13 actual screenshots. These captures show the official Linux build in an isolated Qt desktop without attached physical hardware; they do not claim live audio hardware certification. Linux package contents are unchanged in this Windows maintenance release.
