@@ -4,11 +4,11 @@
 
 Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and audio-reactive visuals into one desktop application. It is independently developed in British Columbia, Canada, and the core mixer can be used without a Freddy AI server.
 
-[Website](https://freddysoftware.com/) · [Download the public previews](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Version 1](https://github.com/softwarefreddy/softwarefreddy#downloads) · [Watch the Resource Monitor demo](https://youtu.be/_PB37xPR0_8) · [Support Freddy](https://ko-fi.com/freddyai)
 
 ![Illustrated six-channel mixer, app controls, MIDI, soundboard and resources](freddy-stream-studio-overview.svg)
 
-## Downloads for everyday testing
+## Version 1 downloads
 
 - **Optional Windows setup helper:** [Freddy Audio Setup installer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.exe) · [Portable BAT](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup.bat) · [Full source and build instructions](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/download/audio-setup-preview.1/Freddy-Audio-Setup-Source.zip). Lists endpoints and opens Windows settings; no automatic audio changes or drivers. Testing preview.
 - [Windows audio configuration: VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok](Windows-Audio-Setup.md)
@@ -17,17 +17,17 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 - [Linux mixer screenshot](Freddy-Stream-Studio-Linux-Compact-Mixer.png) (actual application running in a UI test environment; native audio devices unavailable in this capture)
 
 
-The main Freddy Software hub hosts the current public previews, release notes and checksums. This repository is for reviewing and building the Windows source candidate; it does not represent the exact same release or a hardware-certified build.
+The main Freddy Software hub hosts Version 1 installers, release notes and checksums. Studio Version 1 includes the responsive six-fader mixer, visible Sources zones, detected/muted app chips, Unassigned Apps tray, View all inspector and automatic app routing. Windows native automatic routing is verified only on build 26300.10251. Exact Linux hardware and installer-wizard testing remain outstanding. This repository also hosts the reviewed Windows source candidate; the tagged source snapshot is not a reproducible-build equivalence claim for the packaged release.
 
-| Platform | Latest public preview |
+| Platform | Version 1 download |
 | --- | --- |
-| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Setup.exe) |
-| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio.deb) |
-| Windows Complete | [Freddy AI + Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
-| Linux Complete | [Freddy AI + Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Complete-Installer-Linux.deb) |
-| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
+| Windows x64 | [Freddy Stream Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Setup.exe) |
+| Linux amd64 | [Freddy Stream Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio.deb) |
+| Windows Complete | [Freddy AI + Studio installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
+| Linux Complete | [Freddy AI + Studio DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Complete-Installer-Linux.deb) |
+| Windows update | [Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre) |
 
-[Current Windows & Linux release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
+[Studio Version 1 release notes](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/v1.0.0) · [Previous release for rollback](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/SHA256SUMS.txt). Windows installers are unsigned. Follow the [installation guide](https://github.com/softwarefreddy/softwarefreddy#getting-started); keep Windows security protections enabled. Linux uses PipeWire/PulseAudio and does not require Sonar.
 
 ### Controller integration (active testing)
 
@@ -45,7 +45,7 @@ The main Freddy Software hub hosts the current public previews, release notes an
 
 ## Windows setup: VB-Audio virtual cables (experimental AURA routing)
 
-Freddy Stream Studio can use the Windows audio endpoints that an independently installed virtual cable provides. The following is a **recommended testing layout**, not a hardware-certified configuration. Separate Personal/Stream capture and playback requires a matching AURA Control Hub test build with a verified, enabled Freddy-owned Universal Mix route. The older public preview and reviewed source candidate above may not expose this full routing workflow. If a device or route is unavailable or fails verification, do not force it; use the existing Windows per-app mixer and OBS app capture instead.
+Freddy Stream Studio can use the Windows audio endpoints that an independently installed virtual cable provides. The following is a **recommended testing layout**, not a hardware-certified configuration. Separate Personal/Stream capture and playback requires a matching AURA Control Hub test build with a verified, enabled Freddy-owned Universal Mix route. Version 1 and the reviewed source candidate above may not expose this full routing workflow. If a device or route is unavailable or fails verification, do not force it; use the existing Windows per-app mixer and OBS app capture instead.
 
 ### Optional VB-Audio add-ons — official downloads and licensing
 
@@ -165,6 +165,6 @@ Pending: physical Windows installation/repair/removal, real audio playback, micr
 [Support Freddy Software on Ko-fi](https://ko-fi.com/freddyai). Donations are optional.
 
 
-## Automatic application routing — testing preview
+## Earlier application routing testing preview
 
-[Download the Windows installer, Windows updater ZIP or Linux DEB](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2), or [test the Complete installers](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). This separate prerelease does not replace the main downloads. Windows native automatic routing is verified only on build 26300.10251; other builds use guided routing. Linux physical audio and complete installer testing remain pending. Live routing requires separate opt-in and confirmation before exposing new audio to stream.
+[Download the Windows installer, Windows updater ZIP or Linux DEB](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2), or [test the Complete installers](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). This archived prerelease is superseded by Version 1 above. Windows native automatic routing is verified only on build 26300.10251; other builds use guided routing. Linux physical audio and complete installer testing remain pending. Live routing requires separate opt-in and confirmation before exposing new audio to stream.
