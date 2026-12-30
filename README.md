@@ -12,6 +12,7 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 
 - [Windows audio configuration: VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok](Windows-Audio-Setup.md)
 - [Ion Blue visual preset](Freddy-Ion-Blue-Visual-Preset.json) (visual settings only)
+- [Windows Application Mixer screenshot excerpts](Freddy-Windows-Actual-Application-Mixer-Excerpts.png) (captured on the developer’s Windows computer, showing assigned applications and session counts; cropped for privacy)
 - [Linux mixer screenshot](Freddy-Stream-Studio-Linux-Compact-Mixer.png) (actual application running in a UI test environment; native audio devices unavailable in this capture)
 
 
