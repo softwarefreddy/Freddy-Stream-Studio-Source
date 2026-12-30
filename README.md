@@ -17,7 +17,25 @@ Freddy Stream Studio puts your mixer, app levels, soundboard, MIDI mapping and a
 - **Windows:** [Complete Windows configuration and setup guide](docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). Learn VB-Audio mapping, independent Personal/Stream routes, microphone effects, OBS/TikTok, app routing and the new Settings → Profiles → Recommended Setups workflow. Includes safe setup and troubleshooting instructions; Windows installers remain unsigned.
 - **Linux:** [Complete illustrated Linux configuration and setup guide](docs/linux/LINUX-SETUP.md), including native PulseAudio/PipeWire, profiles, routing, soundboard, resources, and 13 actual screenshots. These captures show the official Linux build in an isolated Qt desktop without attached physical hardware; they do not claim live audio hardware certification. Linux package contents are unchanged in this Windows maintenance release.
 
-![Actual Freddy Stream Studio Linux mixer](docs/linux/screenshots/linux-mixer-controls.png)
+### Actual application screenshots
+
+**1. Linux mixer — six faders and live control layout**
+
+![Freddy Linux mixer, actual six-channel interface](docs/linux/screenshots/linux-mixer-controls.png)
+
+**2. Linux routing — configure Personal and Stream outputs**
+
+![Freddy Linux routing and outputs configuration](docs/linux/screenshots/linux-routing-and-outputs.png)
+
+**3. Linux resource monitor — measured CPU, memory and graphics resources**
+
+![Freddy Linux resource monitor, actual isolated test machine](docs/linux/screenshots/linux-resource-monitor.png)
+
+**4. Windows application mixer — assigned apps and session counts**
+
+![Freddy Windows application mixer, actual earlier developer screenshot excerpts](Freddy-Windows-Actual-Application-Mixer-Excerpts.png)
+
+*Linux screenshots show the official build running in a controlled desktop without attached physical audio hardware. The Windows capture is from an earlier developer-tested build and cropped for privacy; it is not a fresh screenshot of the new Profiles update.*
 
 **Audio Interface Update:** verified Windows private drag-and-drop moves no longer show unnecessary popups; silent/offline sources hide without deleting saved group assignments. New live stream exposure retains separate consent. Linux main tiles hide inactive, corked, muted, zero-volume and unverified sessions (state-based visibility); the Application Mixer retains all detected sources. Linux hardware remains untested. [Manual audio setup profiles](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup-Profiles.zip) include Game A / Media B / Chat C / Aux D, free monitoring, Hi-Fi and optional NVIDIA references. Not an importable preset.
 
