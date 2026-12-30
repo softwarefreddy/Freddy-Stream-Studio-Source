@@ -137,3 +137,66 @@ Cancel is non-mutating. Apply backs up only the previous local routing fields, s
 Additional supported guides: [Microsoft Windows default audio endpoint selection](https://learn.microsoft.com/windows-hardware/drivers/audio/default-audio-endpoint-selection), [Freddy Audio Setup helper](https://github.com/softwarefreddy), and [Freddy Software](https://freddysoftware.com/).
 
 *Test coverage: successful physical Windows audio and automatic output moves have been observed on the configured development PC; hardware, app versions and Windows builds differ. Linux and other platforms require their own setup instructions. No driver, third-party software or Windows security change is included by Freddy.*
+
+
+## Illustrated walkthrough
+
+Seven new 1920 × 1080 captures from the actual Version 1 Windows application running in an isolated example profile. These are native interface captures, not mockups. No live audio playback, microphone capture, device writes, routing, MIDI or streaming was performed.
+
+[Explore the complete Windows and Linux screenshot gallery](SCREENSHOT-GALLERY.md).
+
+### Six-channel mixer
+
+The six faders and separate Personal and Stream controls; routes are inactive and unavailable meters remain N/A.
+
+[![Actual Windows Studio — Six-channel mixer](windows/screenshots/01-mixer-controls.png)](windows/screenshots/01-mixer-controls.png)
+
+[View full-size screenshot](windows/screenshots/01-mixer-controls.png)
+
+### Routing preview
+
+Example output endpoints are shown for review; routing was not started.
+
+[![Actual Windows Studio — Routing preview](windows/screenshots/02-routing-preview.png)](windows/screenshots/02-routing-preview.png)
+
+[View full-size screenshot](windows/screenshots/02-routing-preview.png)
+
+### Recommended Setups preview
+
+Review the suggested mapping before applying it; no setup was applied during this capture.
+
+[![Actual Windows Studio — Recommended Setups preview](windows/screenshots/03-setup-preview.png)](windows/screenshots/03-setup-preview.png)
+
+[View full-size screenshot](windows/screenshots/03-setup-preview.png)
+
+### Microphone effects
+
+Effects rack and controls with bypass still active; no microphone was captured.
+
+[![Actual Windows Studio — Microphone effects](windows/screenshots/05-mic-effects.png)](windows/screenshots/05-mic-effects.png)
+
+[View full-size screenshot](windows/screenshots/05-mic-effects.png)
+
+### Resource Monitor
+
+Actual read-only readings from the isolated Windows test machine, not a performance benchmark.
+
+[![Actual Windows Studio — Resource Monitor](windows/screenshots/06-resources.png)](windows/screenshots/06-resources.png)
+
+[View full-size screenshot](windows/screenshots/06-resources.png)
+
+### Updates and maintenance
+
+Package and backup controls are visible; no update check or installation was performed.
+
+[![Actual Windows Studio — Updates and maintenance](windows/screenshots/07-updates.png)](windows/screenshots/07-updates.png)
+
+[View full-size screenshot](windows/screenshots/07-updates.png)
+
+### Soundboard
+
+The actual soundboard pad layout; no sound was played.
+
+[![Actual Windows Studio — Soundboard](windows/screenshots/08-soundboard.png)](windows/screenshots/08-soundboard.png)
+
+[View full-size screenshot](windows/screenshots/08-soundboard.png)
